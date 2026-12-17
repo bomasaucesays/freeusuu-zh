@@ -233,8 +233,8 @@ async function test(){
 $('#courses').onclick=()=>$('#chooser').showModal();$('#dismiss').onclick=()=>$('#chooser').close();
 for(const [id,names] of Object.entries({...{ru:['Russisch','Russian'],'zh':["Chinees", "Chinese"]},...window.courseDirectory})){
  if(!/^[a-z]{2}$/.test(id))continue;
- const a=document.createElement('a');a.textContent=(id==='zh'?'✓ ':'')+names[0];a.href='https://verdanskio.github.io/freeusuu'+(id==='ru'?'':'-'+id)+'/index.html';$('#catalog').append(a);
+ const a=document.createElement('a');a.textContent=(id==='zh'?'✓ ':'')+names[0];a.href='https://bomasaucesays.github.io/freeusuu'+(id==='ru'?'':'-'+id)+'/index.html';$('#catalog').append(a);
 }
-const starter=document.createElement('a');starter.href='https://verdanskio.github.io/freeusuu/taalstudio.html';starter.textContent='Taalstudio · NL';$('#catalog').append(starter);
+const starter=document.createElement('a');starter.href='https://bomasaucesays.github.io/freeusuu/taalstudio.html';starter.textContent='Taalstudio · NL';$('#catalog').append(starter);
 if(testing)test();else showList();
 
